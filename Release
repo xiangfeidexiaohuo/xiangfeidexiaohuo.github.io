@@ -1,7 +1,7 @@
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Codename: ios
 Components: main
-Date: Mon, 30 Nov 2026 18:43:28 +0000
+Date: Mon, 30 Nov 2026 19:19:40 +0000
 Description: 刀刀个人插件源~
 Label: 刀刀源
 Origin: 刀刀源
@@ -14,7 +14,7 @@ MD5Sum:
  8649acc50fd07997feb91c770547e79a           248884 Packages.lzma
  201d3f1d4338b31dd0eb7423d3e134ce           249832 Packages.xz
  10c492aaded09bc2bc9bed18fc7aa65c           299913 Packages.zst
- e174bbc3a2962ca0c2d924911f03008f              226 Release
+ b488ca84e2b1ba79342678e29fc04d8b              226 Release
 SHA1:
  33d892252d949e2b8e335f3c9ecb98f5368c2b93           887933 Packages
  5b8a416fbf6677810b7d12b4eb675a1df5c82bfc           241402 Packages.bz2
@@ -22,7 +22,7 @@ SHA1:
  0df2d111d9c526e1d050824ab203b767c2a21837           248884 Packages.lzma
  2005cd3c560fab5e4f6064b633a9d053d16b894c           249832 Packages.xz
  a7af170f561702bed716c8629cabddf7f8efba7a           299913 Packages.zst
- 98dc0691321f84065d13da5c2d8a66ebfc2cf833              226 Release
+ 0249a6c334d22ea0c01a68fd01a836eaf79a7bfc              226 Release
 SHA256:
  68a3382e98378fda0ccf5c5095845e02fe717f1317a0c1153984cee99923cb2c           887933 Packages
  b20fecf87c0c8e8713a2f740542a2eb8396d2b1a18285a74ebfd47f09017f71c           241402 Packages.bz2
@@ -30,7 +30,7 @@ SHA256:
  d3536aa6b817f5b11bebed884e2740478001f151dea38cd6ffe9910f0c90c6d0           248884 Packages.lzma
  022f931d024de02350f3f51b542b0037bcf88093a855da6751715d1445c93fea           249832 Packages.xz
  afc7edb7224359e30d67d83a726fa5552369bd4a060755465847afbae048fe43           299913 Packages.zst
- 31432e4c4b978b44b25757a0cac622f9f4b0ad06559d4cafab23298f1d8f914d              226 Release
+ 457dcd6c8eee36e19671d78e27113faf068123664fbfd3d927e1ed6a1e56b985              226 Release
 SHA512:
  8dbe42cda9c861627c63e40b7996d89ea28e76c8dd091bbd453ad5136b7aca6aa6b9da3c66de4bd655a6bfb91d3fc00b8cb67d2d1172119b9c009c7b2de6b57b           887933 Packages
  b26b69b93d195fdacf12eb40558c71e1b62ae7d842ca8c903e8be0df215fb1bc4b8abce1314ed875c9572630289c2a4d36a60885af61841f10986a3916113e6d           241402 Packages.bz2
@@ -38,4 +38,4 @@ SHA512:
  bf8cb4504567296894d9ffd0df425ead68175a07987cf1106a5d90092e5bf628a8d570926ccaaf380061f991df636ece5e0443d8714b2e93395900857e85ed8b           248884 Packages.lzma
  7c2085cad3229ba42152acdfea44074284e8fb2b360273ee3249560e03f5cdd50f990159331acb76d9e5d82f6075c48c50eab44d76cdc058d2d879e58394b1e1           249832 Packages.xz
  c1c74cc6982509ddda7e5867b4a3a9d91a47d5af5c98336a6c549bd6958eed57ea8e211b9a5de0b22d285c882a3bfb4d9a3e4e37d03eb05b8fc62e43e2cdf063           299913 Packages.zst
- c2b49b51d7c8883b8fd706d43506f42937d6316b3360490efc9cb4367f8b44102c2fb989aebf0489f2bc85bdd7cc91c7c6d36164f253b96e8b3f85e00e2f74ea              226 Release
+ b4dae58eac8b1d1727bce878130b5f271470e46c20db6ed13c4244b71f61a5613526f55255b8da22c4f32ca495d98a973333cb09bf80afecd1d0c2bce684860d              226 Release
