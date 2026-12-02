@@ -78,7 +78,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "1.1.9",
+                    "text": "1.1.9.1",
                     "title": "最新版本"
                 },
                 {
@@ -88,7 +88,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026 年 11 月 23 日",
+                    "text": "2026 年 12 月 03 日",
                     "title": "最后更新日期"
                 },
                 {
@@ -103,13 +103,13 @@
             "views": [
                 {
                     "class": "DepictionSubheaderView",
-                    "title": "1.1.9",
+                    "title": "1.1.9.1",
                     "useBoldText": true,
                     "useBottomMargin": false
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "同步源码",
+                    "markdown": "本次更新同步上游：重点完善 AirPlay 字幕功能，新增字幕样式适配、自动翻译字幕、字幕位置调整及讲话人标记隐藏，并修复 AirPlay 字幕丢失、Roku 播放等问题。同时新增仅备份设置、关闭氛围光、长按搜索打开链接、频道页保留帖子等选项，优化 Shorts 首页跳动、标签栏卡死、Duo 布局、锁屏跳过及 dislikes 显示等问题，整体提升播放体验、功能可配置性与稳定性。",
                     "useRawFormat": true
                 },
                 {
