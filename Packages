@@ -1666,37 +1666,18 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
 
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm64e
-Version: 7.3.2.1
+Version: 7.4.2
 Section: 嗨-工具
 Maintainer: NeoFreeBird
-Installed-Size: 11520
+Installed-Size: 11620
 Depends: mobilesubstrate
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./roothide/NFB(RootHide)_7.3.2.1.deb
-Size: 4108676
-MD5sum: 13f87ca399fedf931259580c7eed042e
-SHA1: 6ac6114a003fe9d5ee0e6b432df404477a3f4316
-SHA256: 5f3bcd3a771750ed650d221dde9230387a1f0a65607f764f73bdc88409568bc7
-SHA512: 1b565ad82e829d1b592a69c3017f10a2a7bd481a0b726e5317063092efc36f997ddad7b931c78fb9bd63b292aae6e59ddfb2767a62612d0e5ef280da33bd9fc8
-Description: NeoFreeBird 推特增强插件。
-Name: NeoFreeBird(RootHide)
-Author: NeoFreeBird
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
-
-Package: com.dao.neofreebird.bht
-Architecture: iphoneos-arm64e
-Version: 7.4.0
-Section: 嗨-工具
-Maintainer: NeoFreeBird
-Installed-Size: 11540
-Depends: mobilesubstrate
-Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./roothide/NFB(RootHide)_7.4.0.deb
-Size: 4115370
-MD5sum: 06bf76b7bd6a4bf79312e2a137d2e88e
-SHA1: 3c649d13ccf0dfa43d5c961f9c330a7b6def4898
-SHA256: c445225968bf3ba81f1fe396de007c0cf7a1c73afcda68c0de9cd49910426a7c
-SHA512: e360a500a36a60bfde80d11a1f7590c365bb144a0d266fc28992ba3012f20547cf6f9ce44260d25cc337a3839387606526402a371fc9700399aaa9c8c1e0b300
+Filename: ./roothide/NFB(RootHide)_7.4.2.deb
+Size: 4132000
+MD5sum: d52c0bfbc53dbab92cc6e120b5b902fb
+SHA1: 59684e5418cfdf73dfaeb5bdb95db4912f14f94c
+SHA256: 1d7d9bd6c505313dbaccbdcff519fe95a05c8e72c892f77669d937476c7d4a9b
+SHA512: a8cff5e6be5a0b7e7bb4c3e11c358f3c1b5a11bbd46539f5c5c585cc5401de1c52a733f51213c397b4dd9f68eaa3181b0aa5a72239990fc5f08128196331b7b7
 Description: NeoFreeBird 推特增强插件。
 Name: NeoFreeBird(RootHide)
 Author: NeoFreeBird
@@ -2126,17 +2107,17 @@ Author: 妖刀
 
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm64e
-Version: 1.6.0
+Version: 2.0.0
 Section: 嗨-工具
 Maintainer: Ryuk
 Depends: mobilesubstrate
 Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
-Filename: ./roothide/RyukGram(RootHide)_1.6.0.deb
-Size: 19264692
-MD5sum: 1bb2914ddda9364a4ff2595e1866cedc
-SHA1: 108cc7427cbecaf4b11ebf1ae7043f7bcd816395
-SHA256: 7a87b849961cfc94953ae8ee5ad946190a8c02d7b23ffcd3ec583fd35fe2d04a
-SHA512: 829f311aa2861aed7e836eddd2a2d06013860ea223b54ea685572532395105fb8a69b149490f8d1ce43ec7916d94daa50430040625ae10902668656f76f8085e
+Filename: ./roothide/RyukGram(RootHide)_2.0.0.deb
+Size: 20346848
+MD5sum: 99fe1f527a918514db1a021fe03fcfa7
+SHA1: 940c6fbbf81e73b3d4f58c574c72db8cdf79fcd0
+SHA256: e4165c92e520afa13f36cd032fe7f40ca1531be968bd7fa20b7c5029f96a4e28
+SHA512: 64838151a705be144c2caab13134a5924edea4c8ae36f7d0c4e1f516b3ab325ce58fc98ede14a9f7f5f055c52fb72f597dc0fa0e166e9448755329125db56cde
 Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
 Name: RyukGram(RootHide)
 Author: Ryuk
@@ -2930,44 +2911,6 @@ Description: vivo OriginOS 风格的陀螺仪「翻转卡片」锁屏壁纸 —�
 Name: VivoStyle(RootHide)
 Author: 34306
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/vivo/js.json
-
-Package: com.dao.ytkace
-Architecture: iphoneos-arm64e
-Version: 1.1.9.1
-Section: 嗨-工具
-Maintainer: daodao
-Installed-Size: 7128
-Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
-Conflicts: com.itzzace.ytkace
-Filename: ./roothide/YTKACE(RootHide)_1.1.9.1.deb
-Size: 2267222
-MD5sum: 50314b473e19b6b17dcb176544a53924
-SHA1: bb85244c0d75a6e736b2bc4f32d762e5b0b2544a
-SHA256: 7d43aeb0181338097900adca68795e19460139b6c8f546f96a23f8bf8cf80632
-SHA512: 6fee82e183e575d5a4ef20dd159e99de8fd19908196b8d34e73a7b92cd88160585fc59fe0211b801652930082c57884b4870402eb5dd4eccf64c6d60cc33df6f
-Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
-Name: YTKACE(RootHide)
-Author: itzzace & daodao
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
-
-Package: com.dao.ytkace
-Architecture: iphoneos-arm64e
-Version: 1.1.9
-Section: 嗨-工具
-Maintainer: daodao
-Installed-Size: 6912
-Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
-Conflicts: com.itzzace.ytkace
-Filename: ./roothide/YTKACE(RootHide)_1.1.9.deb
-Size: 2204296
-MD5sum: 4f2388e18f9d467719e6dff9490b78be
-SHA1: 14576a18b0e70b6223ee29f1de1cb9f499fc3263
-SHA256: eb4d3684c7238ef9bc9de331291e33b22b1756959a3849583ce9bb81983d62de
-SHA512: b3499babe233595f86b2679b2e12ebbb494316687d297b4d0e8b2b43e9f693097a60985d7b4d7a583a8e38ee89fa70ab12c15506c43891434dd52e4f487e8163
-Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
-Name: YTKACE(RootHide)
-Author: itzzace & daodao
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
 
 Package: com.dao.ytkace
 Architecture: iphoneos-arm64e
@@ -5482,37 +5425,18 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
 
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm64
-Version: 7.3.2.1
+Version: 7.4.2
 Section: 嗨-工具
 Maintainer: NeoFreeBird
-Installed-Size: 11520
+Installed-Size: 11620
 Depends: mobilesubstrate
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./rootless/NFB(rootless)_7.3.2.1.deb
-Size: 4108074
-MD5sum: 0578fe8615fc1507e15bfea30116cf22
-SHA1: d12e13c352fd9fac548cc0eda1d37cd19f3ea024
-SHA256: 2552c612258c5f4496691ea9b52686f862368a3debdc05cb796c5aaf92fc6ea7
-SHA512: 0f75792ebfce460c35970ee7dcb07460a67279291dd92fd1fffa4f86a22eb4efae295ff8a9273c88360624b1becc622700e75fd75800cc4baa16b9610a29b004
-Description: NeoFreeBird 推特增强插件。
-Name: NeoFreeBird(rootless)
-Author: NeoFreeBird
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
-
-Package: com.dao.neofreebird.bht
-Architecture: iphoneos-arm64
-Version: 7.4.0
-Section: 嗨-工具
-Maintainer: NeoFreeBird
-Installed-Size: 11540
-Depends: mobilesubstrate
-Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./rootless/NFB(rootless)_7.4.0.deb
-Size: 4115144
-MD5sum: 4dceb737ebc0db90c1c0cd87d05beedc
-SHA1: db09839fdcd2f325f00b9c5347e5b61473d39ffd
-SHA256: ca93cd66d4eafba7b4f5d7a99731dd3b5694dd0a9e3d52097e94e372fd9fb27e
-SHA512: 0b647fa3b45bad7aa1860aaf187478b9e91c7ade80b35a04252593ed03cdd7cd1d87fd05d95fbf6c482c79f7c39f531bbc561d2097daa68fbad369609ea0244d
+Filename: ./rootless/NFB(rootless)_7.4.2.deb
+Size: 4132268
+MD5sum: e2502fe681427570ad5665356a663c47
+SHA1: c4b5c87a5f2074c14b33cdce8ce5352f2ac16887
+SHA256: 880fc6aed04869a80b9759bf7ab27292b19ea2c6ed5627426671bbaa1da00632
+SHA512: d5a696aa505128934940ed7bcae6a8cf35fa3871ec36d382b0a70aeef111d6098cae615d3adacea26d3e33ac3e067eaaf1a45e5022c9d0e9a35ce56c987f92bb
 Description: NeoFreeBird 推特增强插件。
 Name: NeoFreeBird(rootless)
 Author: NeoFreeBird
@@ -6129,17 +6053,17 @@ Author: 妖刀
 
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm64
-Version: 1.6.0
+Version: 2.0.0
 Section: 嗨-工具
 Maintainer: Ryuk
 Depends: mobilesubstrate
 Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
-Filename: ./rootless/RyukGram(rootless)_1.6.0.deb
-Size: 19266516
-MD5sum: dc6f0d68aca81b0a3f7f69cf81cfdd8a
-SHA1: 5150176ba6c00e91bf762160ed8527ba3eb63bab
-SHA256: e621d81609e14a75afe3ebe4b3c4944b69e988aa902f41a0b8b27cea69c40fbe
-SHA512: 50521aa6d2aac78b4b7b23def0e6f23f091d4c10555f7b89dbd418b47fa8cc50514bdd80e009a948070f72a2e0c9a3a20e7af5f28baef2ac52380b5651925f04
+Filename: ./rootless/RyukGram(rootless)_2.0.0.deb
+Size: 20343796
+MD5sum: eb567d47ab1310a9898a7f39dc8e84bd
+SHA1: f174e3d30c28d607eadb4fce1516ba04127d1080
+SHA256: d345eb33e63d4577fb745ca4799f29406c03ef2d633756d7b56559c20f5d8e58
+SHA512: ef4060777aae33ada3002763b1c33ffed3f364f6fcc1f2daa965d9e655d49a5249a70672199bc8daf4c7a9d28b524feb6f7d1e89c695ecc23c5f187b3c04ccee
 Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
 Name: RyukGram(rootless)
 Author: Ryuk
@@ -7261,44 +7185,6 @@ SHA512: 1472c1e2f127b6262883aade2a6536bb211a2253f3ade3ea5d80556358029a2901a6a3c7
 Description: WiFiQR和HotspotQR 共用简体中文包(rootless)。
 Name:  WiFiQR & HotspotQR 简体中文包(rootless)
 Author: Alucard
-
-Package: com.dao.ytkace
-Architecture: iphoneos-arm64
-Version: 1.1.9.1
-Section: 嗨-工具
-Maintainer: daodao
-Installed-Size: 7128
-Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
-Conflicts: com.itzzace.ytkace
-Filename: ./rootless/YTKACE(rootless)_1.1.9.1.deb
-Size: 2267550
-MD5sum: 379cfc9beb29694ccb09e0d8129eae01
-SHA1: e0c08119c087096cedf52c3dacd80df00d56750c
-SHA256: a7dee3c02c580658df9bcef9774a20715f27bc7e37c7716edef0a3408a9b715b
-SHA512: 3921f05043c073630379f646d4096ed6de87bd8d022dcfeb7fcf1740f008d21b8f87499472546ea628cee8848fe6a84e2ea159a1f23b58774a82689e79313cad
-Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
-Name: YTKACE(rootless)
-Author: itzzace & daodao
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
-
-Package: com.dao.ytkace
-Architecture: iphoneos-arm64
-Version: 1.1.9
-Section: 嗨-工具
-Maintainer: daodao
-Installed-Size: 6912
-Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
-Conflicts: com.itzzace.ytkace
-Filename: ./rootless/YTKACE(rootless)_1.1.9.deb
-Size: 2203730
-MD5sum: a5735ce23f460c912c14fe47b8252ca8
-SHA1: d07ae798792fd05083481f8c9181b881f40ee99f
-SHA256: a60f119402609a25ecd10f7974f9800d860ffa0f1ebc429291e90fbaef9fa359
-SHA512: a1db85da075c3e3f277e402a2ecd0748ecb608fc8248a57c3214fb8244302fb58be8b4c4415d55b6523e473bbe04058617e0832f03821712f7d5545cd82593de
-Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
-Name: YTKACE(rootless)
-Author: itzzace & daodao
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
 
 Package: com.dao.ytkace
 Architecture: iphoneos-arm64
@@ -15390,37 +15276,18 @@ Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
 
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm
-Version: 7.3.2.1
+Version: 7.4.2
 Section: 嗨-工具
 Maintainer: NeoFreeBird
-Installed-Size: 11520
+Installed-Size: 11620
 Depends: mobilesubstrate
 Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./rootful/NFB_7.3.2.1.deb
-Size: 4108534
-MD5sum: a89fbf598b0c52a80ebbe82ff71e21c6
-SHA1: 878798f3d8dbb9ff34cd61ce3d8f7f51138d6168
-SHA256: b319273bceec451442b1e28dac274a83dd2e0c0cc48be88e4594e19c8ac202e3
-SHA512: f718000b0637f472a8e02769070dc40dc0abefbacea780fc1ec3d509374d3888e875b5a67b87c9662f474b933959cfab2440ca4430fbe92d8d677b2976179a2b
-Description: NeoFreeBird 推特增强插件。
-Name: NeoFreeBird
-Author: NeoFreeBird
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
-
-Package: com.dao.neofreebird.bht
-Architecture: iphoneos-arm
-Version: 7.4.0
-Section: 嗨-工具
-Maintainer: NeoFreeBird
-Installed-Size: 11540
-Depends: mobilesubstrate
-Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./rootful/NFB_7.4.0.deb
-Size: 4117586
-MD5sum: f2045bc42ea8d47ddd7f343252029358
-SHA1: 03ae315fac423af95185fcb8e407192533450d64
-SHA256: 4246b175991ed6805f8a22b2745bbb2249e15896455fd9a8682a9c422ce117a7
-SHA512: ad28f5a405c12fdb4cae0d15c193eea0489f163bfa04e60cf62b05813f748b1a2e5211309f00b007e8417a0c4b04dff3edf83966bfe24e7313146c6127d3e9eb
+Filename: ./rootful/NFB_7.4.2.deb
+Size: 4131754
+MD5sum: 0437894fdb864e81f5c4d95c3e0bfeec
+SHA1: 18e5e209a4ec52630c274c88feac819e32143e41
+SHA256: 397a50cf71cf54e8e8c678e1010e226be8a89a45899edb2cc385a7463b858a9f
+SHA512: 3d1095596bb96462bf786850604ca4f360e3114b44d86e19652d0bb67469d1c35ec1d982ef26985811f7931a13feed0c1a0fadaa28215c6c9be020e351731eeb
 Description: NeoFreeBird 推特增强插件。
 Name: NeoFreeBird
 Author: NeoFreeBird
@@ -17019,17 +16886,17 @@ Author: 妖刀
 
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm
-Version: 1.6.0
+Version: 2.0.0
 Section: 嗨-工具
 Maintainer: Ryuk
 Depends: mobilesubstrate
 Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
-Filename: ./rootful/RyukGram_1.6.0.deb
-Size: 19263068
-MD5sum: 93956770d3db18e10cec189f1694f4c5
-SHA1: 11d33744f090be275ced88cb05a03a108d3e50ac
-SHA256: b7a3c0e43110b8c5a7d0bf3c37d4db6f2dd892eb3976d0bcd6a258a9e33142c8
-SHA512: 0302344c84818f7369bd5678e644bffc7155ab42577b3c461ce198909bc0956269b7189e69cbb1c7dc87834744372ed0d9689e2516a05b1ea32936fbdef4ffe3
+Filename: ./rootful/RyukGram_2.0.0.deb
+Size: 20340300
+MD5sum: 5222eaeee601f92d0a805c370c2a9916
+SHA1: 0a111244d3d25a049be1a28171c53a80c8fe65a8
+SHA256: cb4a357bcf0b34a103c51ad5d96659e0d5cfbb9466b657fadba662e54cb042f5
+SHA512: 382b6aefd699adf6549801cd2929399b78d8930d0f32abe9624b6da06a0db7cd83da6a0c2c72c0a86c75e5e6f3e2f35135715289ba35de8225e1fd287aaeecde
 Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
 Name: RyukGram
 Author: Ryuk
@@ -20377,44 +20244,6 @@ SHA512: bd945f4260ea62ce48b47bc42f2304e2a1329a2d5e250bd296b0c94d2447aeb26849cbb9
 Description: Xina1专版NewTerm3，Xina1用户千万不要更新Procursus源提示的三十几个依赖更新，千万别更新！！！
 Name: NewTerm 3(Xina1)
 Author: HASHBANG Productions
-
-Package: com.dao.ytkace
-Architecture: iphoneos-arm
-Version: 1.1.9.1
-Section: 嗨-工具
-Maintainer: daodao
-Installed-Size: 7128
-Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
-Conflicts: com.itzzace.ytkace
-Filename: ./rootful/YTKACE_1.1.9.1.deb
-Size: 2267290
-MD5sum: 53a2ef21cb1889c93f6ec759d9b5942b
-SHA1: bc56e01ca004434956495a030ab000752f9fe387
-SHA256: 65e1054bc0910821e51b522243a9c00e696cb1c03539672007b03ba19b86bee6
-SHA512: f68410f6c115c3b52a67d82ef937b50a0bfbf81558d73948d2f3f0cdb285d8e4f871242e13de8f501508d37e7a43c24b099bc070ad384b3908870bca3f2602e7
-Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
-Name: YTKACE
-Author: itzzace & daodao
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
-
-Package: com.dao.ytkace
-Architecture: iphoneos-arm
-Version: 1.1.9
-Section: 嗨-工具
-Maintainer: daodao
-Installed-Size: 6912
-Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
-Conflicts: com.itzzace.ytkace
-Filename: ./rootful/YTKACE_1.1.9.deb
-Size: 2204196
-MD5sum: 9328519dbd6d36c5b37b36d37b5197a9
-SHA1: 62049fbae893a442f257309dca09f91934ba7dc7
-SHA256: 7a2c4b4426672a6502c3e24ede3fc74a86ddb6f78df05f459d2bc9f8de630287
-SHA512: dadac437eaf876eb38a2f4e495d6038966295a0b0dbe35bbd5dabcdce1694764c44f2864383b64eedac57116f1c72286ef8d120df773cc75a55f82f41577468f
-Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
-Name: YTKACE
-Author: itzzace & daodao
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
 
 Package: com.dao.ytkace
 Architecture: iphoneos-arm
