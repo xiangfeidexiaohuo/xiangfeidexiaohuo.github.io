@@ -3054,6 +3054,24 @@ Description: Zetsu 简体中文包(RootHide)。
 Name: Zetsu 简体中文包(RootHide)
 Author: 妖刀
 
+Package: com.dao.ntfy
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: 嗨-工具
+Maintainer: witu
+Installed-Size: 524
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.witu.ntfy, com.dao.donut
+Filename: ./roothide/ntfy(RootHide)_1.0.deb
+Size: 78446
+MD5sum: 23b824309dc866c11a3be7ef3771bec9
+SHA1: 46663afc6b4e087c3ee6c7bec395146a86623207
+SHA256: a828d89276805324c4f9ee3629524bee21c813d7515489300b4671f5cf0e5fb1
+SHA512: 1f9a5914f6568785d671acbd0dde0324e18fb3b7cfa45eec64ab04a2dd5b42afa0171755b54adbc91fd0b3fdedc03f0b5e87a0ddfcf4a8f144e70f87e8a8137c
+Description: 主屏幕图标与文件夹的极简通知小红点。
+Name: ntfy(RootHide)
+Author: witu
+
 Package: com.dao.replaced
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -7379,6 +7397,24 @@ SHA512: 08fb4bdaa8b696e5c658da183191667d9b7531ca86203e5975e514475f4f9c2af79872aa
 Description: 图片和颜色计算控件，Liddell小横幅插件的依赖。
 Name: libKitten(rootless)
 Author: Traurige <hello@traurige.dev>
+
+Package: com.dao.ntfy
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: 嗨-工具
+Maintainer: witu
+Installed-Size: 528
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.witu.ntfy, com.dao.donut
+Filename: ./rootless/ntfy(rootless)_1.0.deb
+Size: 77668
+MD5sum: 187b340dd64291604ab52ee5a159a8e2
+SHA1: d1df0cdf40100ed9d6a934a8caeda5cda4122ea9
+SHA256: 259f91a990bc063d2952e848160255421858ce553a3dc41098f6529ea57674ea
+SHA512: 652a58763dc0706ec262ec19e89a7c8ceb3f858c2d9f43f530d1d99c1d2c15b797fe947d858ff6fc901473a6fd8bbdd8669feef21904e55cec72f216734d0c21
+Description: 主屏幕图标与文件夹的极简通知小红点。
+Name: ntfy(rootless)
+Author: witu
 
 Package: com.dao.replaced
 Architecture: iphoneos-arm64
