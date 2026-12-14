@@ -2931,6 +2931,25 @@ Name: YTKACE(RootHide)
 Author: itzzace & daodao
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
 
+Package: com.dao.ytkace
+Architecture: iphoneos-arm64e
+Version: 1.2.2
+Section: 嗨-工具
+Maintainer: daodao
+Installed-Size: 7716
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Conflicts: com.itzzace.ytkace
+Filename: ./roothide/YTKACE(RootHide)_1.2.2.deb
+Size: 2442554
+MD5sum: 683067ceb2920ec21a2fe756e4311ff4
+SHA1: 95161b6ebd238c8458b7a2b5c04fb5eae8c60c8b
+SHA256: 0943e622f99a2d4890c882b6a43a55da5efc143c6824cecbfb186cb9812ef190
+SHA512: 328964d98e329415fe0d47314f8bc9fcfafe73c607c64a9a3597b9de5885dc7f723468c125eed34e1ff77fde06f3e6069096d44b4b322bef3284b1af0e719e27
+Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
+Name: YTKACE(RootHide)
+Author: itzzace & daodao
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
+
 Package: com.dao.ytlite
 Architecture: iphoneos-arm64e
 Version: 5.2.1
@@ -7218,6 +7237,25 @@ MD5sum: 63273aa6742b202c18803239e081aef1
 SHA1: ac92f61a88887b2e9e207a940678a955490d2573
 SHA256: c987cf949b9628eb5e4fe545ca8de4de6e0ee1521db11da6318fbf92bc88b8f0
 SHA512: 072af0d6fc12a1d7c41e016ff2ca3b4f938bb5579ab9800ea3201c5d90fd7efeef12df2c207966d4cc688777b176df22e4c68f489d13b2934b374e4aea27a1fc
+Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
+Name: YTKACE(rootless)
+Author: itzzace & daodao
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
+
+Package: com.dao.ytkace
+Architecture: iphoneos-arm64
+Version: 1.2.2
+Section: 嗨-工具
+Maintainer: daodao
+Installed-Size: 7716
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Conflicts: com.itzzace.ytkace
+Filename: ./rootless/YTKACE(rootless)_1.2.2.deb
+Size: 2440738
+MD5sum: 4c4148803a168e902e7f8c53319f944a
+SHA1: 7860f5d0fcfa74836006038e4c7b775f549c5c55
+SHA256: 9e9bf83379a7f99317f43d7168021256fff9f75e0f59c3c27318fe83ba7ed31e
+SHA512: 669984fb72c6df9fffb635a5739c9fec0e97354f329bcd134d7047435c375f6d6b3a678ed2618c362362ac28140805d74e60e78414c1524fd584297a8e3b2a5a
 Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
 Name: YTKACE(rootless)
 Author: itzzace & daodao
@@ -20295,6 +20333,25 @@ MD5sum: 86c9518baa63148a293d9f71b824c668
 SHA1: f3a21548d756b84eb92e7f0e57f36a079118231a
 SHA256: 6d84267e76ece3152d7c9adec5926e97be5ec80467e0c51ef781441e0343711d
 SHA512: 59e81f181b6a25b5254e5635e4c018b1821dcbb5d8679417dd8f3b511d61718da027e0071d758a695cc48fe254d11507cab93eabe563bfe29cca4402a4f9ad20
+Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
+Name: YTKACE
+Author: itzzace & daodao
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
+
+Package: com.dao.ytkace
+Architecture: iphoneos-arm
+Version: 1.2.2
+Section: 嗨-工具
+Maintainer: daodao
+Installed-Size: 7716
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Conflicts: com.itzzace.ytkace
+Filename: ./rootful/YTKACE_1.2.2.deb
+Size: 2442108
+MD5sum: f481dd05a8176108a1992a376fe19458
+SHA1: a508889e02ec7f91117ee99e538fb798ca82e4a7
+SHA256: 61c33c1c72100160521b944688d615e45ccba11441b39022b64ffef9f54faa81
+SHA512: 073514002096c8ce304d323914094b74f0e82f1609230f211f0403df3ad6fc318ed29d1ec9866a0eacc4f126958bee03ec56f8a59fc8d4006b1078a3852e3062
 Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
 Name: YTKACE
 Author: itzzace & daodao
