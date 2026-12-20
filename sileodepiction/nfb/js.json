@@ -74,7 +74,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "7.4.2",
+                    "text": "7.5.0",
                     "title": "最新版本"
                 },
                 {
@@ -84,7 +84,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026 年 12 月 12 日",
+                    "text": "2026 年 12 月 20 日",
                     "title": "最后更新日期"
                 },
                 {
@@ -99,7 +99,7 @@
             "views": [
                {
                     "class": "DepictionSubheaderView",
-                    "title": "7.4.2",
+                    "title": "7.5.0",
                     "useBoldText": true,
                     "useBottomMargin": false
                },
