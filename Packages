@@ -190,35 +190,17 @@ Author: aReo
 
 Package: com.dao.apptools15
 Architecture: iphoneos-arm64e
-Version: 2.9.7
+Version: 3.0.4
 Section: 嗨-付费
 Maintainer: aReo
 Depends: firmware (>=15.0), mobilesubstrate
 Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
-Filename: ./roothide/AppTools15-17(RootHide)_2.9.7.deb
-Size: 2462920
-MD5sum: c156ea61aca7725acc84dfa97b7ffde1
-SHA1: 4aab8af6be2a6430119fdfba8f7078a0f6a1bf6e
-SHA256: 54beb31817ac3bbb8ecc8ab08e6d8c36d3e8e64f6886bcff4f38a6bbbe535df4
-SHA512: 204729ce3cad5ebbb9d3c984cc3fe03a2edab67f6034cad925942f437f9179a9540e314d69c6de8059fbde852d97ac3c6cf43981eade75d8f65c9fd2149daf90
-Description: AppTools for iOS15~17，强大的App类辅助插件，可以清理缓存、备份程序、清理角标、自定义分辨率、禁止插件插件注入等，系付费插件，自行购买。
-Name: AppTools15-17(RootHide)
-Author: aReo
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
-
-Package: com.dao.apptools15
-Architecture: iphoneos-arm64e
-Version: 2.9.8
-Section: 嗨-付费
-Maintainer: aReo
-Depends: firmware (>=15.0), mobilesubstrate
-Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
-Filename: ./roothide/AppTools15-17(RootHide)_2.9.8.deb
-Size: 2516936
-MD5sum: 657985ff0e1ccd06c7dc2cdc71511047
-SHA1: 22a3e2debede4cb89936a46ec76cfc7dff25e482
-SHA256: 0f66ef6c1c8545288b9683c460517b4f908c962ef4f36c740ad28ad817975ac5
-SHA512: 6a5293114cc638ccdcc98ebcbabe5f2afc461b4bbced93389928d78237b0ae7ea9da089b2fb571b20b6c47419e54a17b4ae86851fe6f96ecca2c1fc534f6a2cb
+Filename: ./roothide/AppTools15-17(RootHide)_3.0.4.deb
+Size: 2629032
+MD5sum: 6f775a950fedc5a9009e69a3f2bb1a46
+SHA1: d0ee0fdb37f33af187c26b0895da4f91ba72dc13
+SHA256: a664f39fdb53422de660de9d01cbaa01adaa26f7bd47f1a92df2696f69307080
+SHA512: 778f32e8c85e8d6d2af34a238bd2312002d1e6c8f819c51366b5279cd0f043ca62b813dd1ce2e4860ce35df021c8d1fcdaa7d06323b70ec1f225d19a2db36633
 Description: AppTools for iOS15~17，强大的App类辅助插件，可以清理缓存、备份程序、清理角标、自定义分辨率、禁止插件插件注入等，系付费插件，自行购买。
 Name: AppTools15-17(RootHide)
 Author: aReo
@@ -2948,6 +2930,25 @@ Name: YTKACE(RootHide)
 Author: itzzace & daodao
 Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
 
+Package: com.dao.ytkace
+Architecture: iphoneos-arm64e
+Version: 1.3.0
+Section: 嗨-工具
+Maintainer: daodao
+Installed-Size: 8000
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Conflicts: com.itzzace.ytkace
+Filename: ./roothide/YTKACE(RootHide)_1.3.0.deb
+Size: 2510420
+MD5sum: f2a08cad7cf5ebb781cf989553b6fec8
+SHA1: fee0b801c70ce8fd5a704ae55f4944d5ef733690
+SHA256: 2e1bc6d4cc61be84832dedf112d930d271d2ce7c21f1f1ad5947b296dbb5484c
+SHA512: 77789674393a70ba6f0586101c907033d73b265b5b50373691a074b4b9110fddc8c68eef90c3eb6dcf2662fef485f8948d5bf25314e3efc1d7338df48b73976e
+Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
+Name: YTKACE(RootHide)
+Author: itzzace & daodao
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
+
 Package: com.dao.ytlite
 Architecture: iphoneos-arm64e
 Version: 5.2.1
@@ -3471,35 +3472,17 @@ Author: aReo
 
 Package: com.dao.apptools15
 Architecture: iphoneos-arm64
-Version: 2.9.7
+Version: 3.0.4
 Section: 嗨-付费
 Maintainer: aReo
 Depends: firmware (>=15.0), mobilesubstrate
 Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
-Filename: ./rootless/AppTools15-17(rootless)_2.9.7.deb
-Size: 2469892
-MD5sum: 01e953cd8b59cdbbdf352a240fec048d
-SHA1: 0002ca12aeefb4d67b12a169761b8b180ed3444a
-SHA256: f8b11515bc106774ea29dc670fc783466380a21f33accb4a2eaada999f7d7217
-SHA512: 2a1112fb9a187f7d51eff1ecb40e25c26abc77cdb92c344721c9d577c9c3e4d79628c8c01493a3169fa27450c4f7a41c76ea2d06836bdc6f63af2b6407bda5ef
-Description: AppTools for iOS15~17，强大的App类辅助插件，可以清理缓存、备份程序、清理角标、自定义分辨率、禁止插件插件注入等，系付费插件，自行购买。
-Name: AppTools15-17(rootless)
-Author: aReo
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/apptools/js.json
-
-Package: com.dao.apptools15
-Architecture: iphoneos-arm64
-Version: 2.9.8
-Section: 嗨-付费
-Maintainer: aReo
-Depends: firmware (>=15.0), mobilesubstrate
-Conflicts: com.flex2areo.apptools15rootless, com.flex2areo.apptools15roothide, com.flex2areo.apptools15, com.dao.apptools15roothide, com.dao.apptools15rootless
-Filename: ./rootless/AppTools15-17(rootless)_2.9.8.deb
-Size: 2507748
-MD5sum: a55cfcecb53ad1ace3861d24466e1294
-SHA1: 5e9eba4265e3ffe1c65dcf78c3d8a98d62640c4f
-SHA256: 28e87203df6100d6cf6d685c22f45abddf5f584f7baa777bee8ffa983465c36d
-SHA512: 9b83ff113134c80c077a97dfa9e41e3caac8290a7a74c609db32d51098a1b333af6a0d6ea30736c05d14c51ab6c458f9d32968cbb84c1d9d28a6f766961138c1
+Filename: ./rootless/AppTools15-17(rootless)_3.0.4.deb
+Size: 2642296
+MD5sum: b6a7e1ad05b2cb49ad9a50e76d133c0f
+SHA1: 6598115c302523ff54a6dbc897ac68861fcabdc4
+SHA256: f36ab507cf7ea73ec0eb84b466cecd9532f366b41073106483fe105458da860d
+SHA512: 5a2df74bbf406d6b3cc34bf080e769cad87aad8d2b7716195a3d3f17112f589709ea0e9fc44d5d94fbae21d389edd00e9b0d3b5c73403b2083b48664486d4e1c
 Description: AppTools for iOS15~17，强大的App类辅助插件，可以清理缓存、备份程序、清理角标、自定义分辨率、禁止插件插件注入等，系付费插件，自行购买。
 Name: AppTools15-17(rootless)
 Author: aReo
@@ -7252,6 +7235,25 @@ MD5sum: e5573460eeedd4aecd8d333d94dc4907
 SHA1: 4b2b47f5ee17409faf4614025d21e3612b99bec7
 SHA256: 22562dfdff8ed1ee94e69ffbe8c7878da936e410ca62f4949e6b4a1cfb17f5a2
 SHA512: a4058d6058e39f229f032a34370a935939ea8387b71964e69cce95561fb2d966a7e1b608bb255af8c8df941ccdab5e9519a32e0fa720718970008709ab2c58a5
+Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
+Name: YTKACE(rootless)
+Author: itzzace & daodao
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
+
+Package: com.dao.ytkace
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Section: 嗨-工具
+Maintainer: daodao
+Installed-Size: 8000
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Conflicts: com.itzzace.ytkace
+Filename: ./rootless/YTKACE(rootless)_1.3.0.deb
+Size: 2511832
+MD5sum: 8b381468e2ca6f66b9f579190319e380
+SHA1: 22d58f6490bc5f5124d2c1615361f7f7c1985e6b
+SHA256: a3132299da8dbcc9db2b2e87d0fecabef5830afdd9f2b44c1ee8bc2fe3aa103a
+SHA512: dc5611ad2b58794e0b9b4061644ae58998976f37c97f6058c453a2ebd5456379746aea42a6574955d7343fe5cbc60ed8af55610e65934c14342402adbd14702c
 Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
 Name: YTKACE(rootless)
 Author: itzzace & daodao
@@ -20346,6 +20348,25 @@ MD5sum: c239ee6f29b79075d4ee3e08757d2f15
 SHA1: 3d0e743d202e95fd7689964c4a7453289d1af197
 SHA256: 232377c8f378d53978c7f74fa4c9d9f7211226e0370e2659c1b2ca0fa8133eaf
 SHA512: 023b577cd81582228723da1d022747ed4117c044c3e811770eef56372f77ad1809959a2dae8d922df6246fa9434e3e9442a6d34e98614aeee8aa03d3c3c82fb1
+Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
+Name: YTKACE
+Author: itzzace & daodao
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/ytkace/js.json
+
+Package: com.dao.ytkace
+Architecture: iphoneos-arm
+Version: 1.3.0
+Section: 嗨-工具
+Maintainer: daodao
+Installed-Size: 8000
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0)
+Conflicts: com.itzzace.ytkace
+Filename: ./rootful/YTKACE_1.3.0.deb
+Size: 2511528
+MD5sum: fa73ccdbda8fc5ce039140ff85e70195
+SHA1: d3095e26b7638f9fbb7b10cb564a60ab57f812b3
+SHA256: e9d3bb824610123f25446acfc08235eee0a6c32ec7597fa25a12588a809d7b48
+SHA512: 1eeecd351db6288e1e956ab03da57be29b1df714b3ad327185b1aaa264105a1d89ca89ec4deef1ee8a799bbddc50420e202156c00c015d4ab2afd5ee579fbb5a
 Description: YouTube 多功能插件，根据开源编译，刀刀补全翻译，并优化部分功能。
 Name: YTKACE
 Author: itzzace & daodao

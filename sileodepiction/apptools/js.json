@@ -61,7 +61,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2.9.8",
+                    "text": "3.0.4",
                     "title": "最新版本"
                 },
                 {
@@ -71,7 +71,7 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026 年 11 月 28 日",
+                    "text": "2026 年 12 月 23 日",
                     "title": "最后更新日期"
                 },
                 {
@@ -84,6 +84,17 @@
             "class": "DepictionStackView",
             "tabname": "更新日志",
             "views": [
+                {
+                    "class": "DepictionSubheaderView",
+                    "title": "3.0.4",
+                    "useBoldText": true,
+                    "useBottomMargin": false
+                },
+                {
+                    "class": "DepictionMarkdownView",
+                    "markdown": "移除不常用的“设置角标”功能；</br> “视频加速”功能更名为“时间加速”，通过调节时间流速（进入应用左上角面板）可实现跳过激励视频、时长任务、游戏变速等；</br> 优化开启全局省电模式下，手动打开的系统低电量模式注销会关闭的问题；</br> 大幅提升全局省电模式的省电效果。",
+                    "useRawFormat": true
+                },
                 {
                     "class": "DepictionSubheaderView",
                     "title": "2.9.8",
