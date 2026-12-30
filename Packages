@@ -936,35 +936,17 @@ Author: 妖刀
 
 Package: com.dao.spotify
 Architecture: iphoneos-arm64e
-Version: 7.0.1
+Version: 7.6.0
 Section: 嗨-工具
 Maintainer: jaydenjcpy
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0)
+Depends: firmware (>= 16.1)
 Conflicts: com.eevee.spotify
-Filename: ./roothide/Eevee(RootHide)_7.0.1.deb
-Size: 2631356
-MD5sum: 600684837f63535ac89977a980d427e4
-SHA1: 58175d673b0a43f87ef3ee5189a62301f35593f4
-SHA256: 46d00f419d2200e48affa801a466a1f0ba5e5fd1e7f93b902576fa3edd3864a2
-SHA512: eefb5844ca3dd60336ebf7f07b295801cd313753bc0718ada590ab4e611a6c2d18e9dcf62a96d7815bcc8de9943b0a4d0622f675c5abdc4d92fd9519a48b36bd
-Description: 免费获得 Spotify Premium，就像 Spotilife 一样；更多的歌词服务，更多的自定义。
-Name: Eevee(RootHide)
-Author: Eevee
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/eevee/js.json
-
-Package: com.dao.spotify
-Architecture: iphoneos-arm64e
-Version: 7.5.1
-Section: 嗨-工具
-Maintainer: jaydenjcpy
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0)
-Conflicts: com.eevee.spotify
-Filename: ./roothide/Eevee(RootHide)_7.5.1.deb
-Size: 2959732
-MD5sum: 8e2730f0075b72f6c906c8a75e83d113
-SHA1: 88d0b6e3069a115bb320aea2de3553e6b51b603b
-SHA256: 9ca923596be9a2e9a36afe3593293b36cd1cf4910ee1e8de88f58a90a8758565
-SHA512: 0e0775ecfb686ce471c063ef0474d74a5b0ec3d3cadbad021e60f13bf77f1459a75b34db8e3753cc46f625fc513421afdab231b790a6fe492c5fe48ddeec85c5
+Filename: ./roothide/Eevee(RootHide)_7.6.0.deb
+Size: 3537228
+MD5sum: e09942dda3b3005de6ec0e8445c94d1d
+SHA1: 57ff48c7af92cddadb56576b82cb9f3303469ac9
+SHA256: 4ce643a3114adf828c84dd31ba971423cdd1630436a23bba463287a2f190c3fd
+SHA512: 61b2920d745f9d9f652aff3d149de2db99393dac601ccdfbb21ada2491ea1c3e5c252cfbd22e6c2bcc8c417b7a162a1dfc4c3cd0a91deba3c89185ac836fa231
 Description: 免费获得 Spotify Premium，就像 Spotilife 一样；更多的歌词服务，更多的自定义。
 Name: Eevee(RootHide)
 Author: Eevee
@@ -4533,35 +4515,17 @@ Author: 妖刀
 
 Package: com.dao.spotify
 Architecture: iphoneos-arm64
-Version: 7.0.1
+Version: 7.6.0
 Section: 嗨-工具
 Maintainer: jaydenjcpy
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0)
+Depends: firmware (>= 16.1)
 Conflicts: com.eevee.spotify
-Filename: ./rootless/Eevee(rootless)_7.0.1.deb
-Size: 2555152
-MD5sum: df88de17c8d50ebb3f8bd6bd7d56687a
-SHA1: 648ea9b7a54b37dcd7daceba99cbc8e4e3f4a2b1
-SHA256: 0534f68a2dad2da62766ad148c7603ea1aef9a3893702da93d3e50f6c2f4c0d3
-SHA512: 18e5126f6147bf48e1570386ce7fad5d674d878fefbbe6bff1ee97804e373b3ca08a5651f8fd31913a70f545688557dd2ba86cad4ccb5233b57ef25f3c54d130
-Description: 免费获得 Spotify Premium，就像 Spotilife 一样；更多的歌词服务，更多的自定义。
-Name: Eevee(rootless)
-Author: Eevee
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/eevee/js.json
-
-Package: com.dao.spotify
-Architecture: iphoneos-arm64
-Version: 7.5.1
-Section: 嗨-工具
-Maintainer: jaydenjcpy
-Depends: dev.theos.orion (>= 1.0.0), firmware (>= 14.0)
-Conflicts: com.eevee.spotify
-Filename: ./rootless/Eevee(rootless)_7.5.1.deb
-Size: 2887272
-MD5sum: 9f073dbe3826f85afebe242858125072
-SHA1: fcd7114bbb2feae04c286b68dae4a17e15dd9519
-SHA256: 622f546050c0b0983ec18ded1eb1cece45f48761c5797875d2916ef19377a45e
-SHA512: 09ed728d679af3b86db240190cfbd9cd2ff30d12cecea2d9aad60713256910eb4155f0b5fc33ac8f0052b41fd7a40e9d25ace119adfff73a21fd1bf12780e933
+Filename: ./rootless/Eevee(rootless)_7.6.0.deb
+Size: 3536380
+MD5sum: 6de9256f0ff3d819002d7ea39dba5ecf
+SHA1: 9101600d32872c63fdd634de868e7b1a441b77d3
+SHA256: 77040f63252fae9e8c9593b89396d2713cff79016a72f8e7e7ec8bc296a3fd78
+SHA512: 3a36028388b8f571118544cec7e8434f345280ebb6294c5aff429d7ba9e6b3d342b1cf1ef90bf56a56b7cd49037189d1f04be081b77fab57aa52d473a5a734c4
 Description: 免费获得 Spotify Premium，就像 Spotilife 一样；更多的歌词服务，更多的自定义。
 Name: Eevee(rootless)
 Author: Eevee

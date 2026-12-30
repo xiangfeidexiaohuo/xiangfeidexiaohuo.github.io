@@ -61,17 +61,17 @@
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "7.5.1",
+                    "text": "7.6.0",
                     "title": "最新版本"
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "14.0 - 26.0.1",
+                    "text": "16.1 - 26.0.1",
                     "title": "支持系统范围"
                 },
                 {
                     "class": "DepictionTableTextView",
-                    "text": "2026 年 12 月 02 日",
+                    "text": "2026 年 12 月 30 日",
                     "title": "最后更新日期"
                 },
                 {
@@ -86,13 +86,13 @@
             "views": [
                 {
                     "class": "DepictionSubheaderView",
-                    "title": "7.5.1",
+                    "title": "7.6.0",
                     "useBoldText": true,
                     "useBottomMargin": false
                 },
                 {
                     "class": "DepictionMarkdownView",
-                    "markdown": "- 支持 Spotify v9.2.2",
+                    "markdown": "- 支持 Spotify v9.2.10",
                     "useRawFormat": true
                 },
                 {
