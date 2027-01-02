@@ -1611,25 +1611,6 @@ Author: 妖刀
 
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm64e
-Version: 7.4.2
-Section: 嗨-工具
-Maintainer: NeoFreeBird
-Installed-Size: 11620
-Depends: mobilesubstrate
-Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./roothide/NFB(RootHide)_7.4.2.deb
-Size: 4132000
-MD5sum: d52c0bfbc53dbab92cc6e120b5b902fb
-SHA1: 59684e5418cfdf73dfaeb5bdb95db4912f14f94c
-SHA256: 1d7d9bd6c505313dbaccbdcff519fe95a05c8e72c892f77669d937476c7d4a9b
-SHA512: a8cff5e6be5a0b7e7bb4c3e11c358f3c1b5a11bbd46539f5c5c585cc5401de1c52a733f51213c397b4dd9f68eaa3181b0aa5a72239990fc5f08128196331b7b7
-Description: NeoFreeBird 推特增强插件。
-Name: NeoFreeBird(RootHide)
-Author: NeoFreeBird
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
-
-Package: com.dao.neofreebird.bht
-Architecture: iphoneos-arm64e
 Version: 7.5.0
 Section: 嗨-工具
 Maintainer: NeoFreeBird
@@ -1642,6 +1623,25 @@ MD5sum: ef9dc2d1848d7f7f5707fea262911f42
 SHA1: ec816473dc548ce5c0451280f9a6937e70fe659a
 SHA256: 01f5128b1f8de5165e70f2951aad8f83a51686b115f2206538c49a8d76cfba10
 SHA512: ba95decca01046078057286e6348814645eae2346273fd8cefd09ac53048f9dce94dec97c7acc307e6e5667112bea1f5d65a6f397b21384e762930e067d87358
+Description: NeoFreeBird 推特增强插件。
+Name: NeoFreeBird(RootHide)
+Author: NeoFreeBird
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
+
+Package: com.dao.neofreebird.bht
+Architecture: iphoneos-arm64e
+Version: 7.5.1
+Section: 嗨-工具
+Maintainer: NeoFreeBird
+Installed-Size: 11672
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
+Filename: ./roothide/NFB(RootHide)_7.5.1.deb
+Size: 4153388
+MD5sum: 725a95e6bdb7d58e1de07609cdde1bca
+SHA1: 385ce78dc07de2adbd8ec22aedd15204e74cac08
+SHA256: 9d82fa9ef65d69b0b8e1781879f73eb02e5e55beb18258d8116c4730ee9b3a33
+SHA512: c9395dd82ae31baad3ea25ff053d9459a9e83ad289b4791b5f3df35c6fee796fc33ddb1c1d97c2321b356bfb754a8a930c8100e20358b6ccc50b5d9d691e8e5a
 Description: NeoFreeBird 推特增强插件。
 Name: NeoFreeBird(RootHide)
 Author: NeoFreeBird
@@ -1891,6 +1891,23 @@ Description: 整理设置首页，集中收纳越狱插件；支持iOS15-26.0.1�
 Name: PrefNest(RootHide)
 Author: mlgm
 
+Package: com.dao.prefnest
+Architecture: iphoneos-arm64e
+Version: 1.3
+Section: 嗨-工具
+Maintainer: mlgm
+Depends: mobilesubstrate, firmware (>= 15.0), preferenceloader
+Conflicts: com.mlgm.prefnest
+Filename: ./roothide/PrefNest(RootHide)_1.3.deb
+Size: 191660
+MD5sum: 611e583eef7c062caa23f8c9c4ab2d14
+SHA1: 3b365080d667feb7394a4faefc5f518d91905ad8
+SHA256: 41f905186da59a8e09a05a8d5cde7709f5733fc510bd3cc347b523ad677550cf
+SHA512: 11584690eaffe5257f29fc0c7fb7ffa462a041c6b839d992df654cef34b61a3c80c086a82411f689081fa16ffa550d53a551d016a777e3a5a1b4e0156d6258b9
+Description: 整理设置首页，集中收纳越狱插件；支持iOS15-26.0.1，特别是iOS18+默认插件入口在设置的通用里，用这个可以归纳到设置顶部/底部。
+Name: PrefNest(RootHide)
+Author: mlgm
+
 Package: com.dao.pf2.cn
 Architecture: iphoneos-arm64e
 Version: 0.1.2
@@ -2071,23 +2088,6 @@ Author: 妖刀
 
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm64e
-Version: 2.0.0
-Section: 嗨-工具
-Maintainer: Ryuk
-Depends: mobilesubstrate
-Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
-Filename: ./roothide/RyukGram(RootHide)_2.0.0.deb
-Size: 20346848
-MD5sum: 99fe1f527a918514db1a021fe03fcfa7
-SHA1: 940c6fbbf81e73b3d4f58c574c72db8cdf79fcd0
-SHA256: e4165c92e520afa13f36cd032fe7f40ca1531be968bd7fa20b7c5029f96a4e28
-SHA512: 64838151a705be144c2caab13134a5924edea4c8ae36f7d0c4e1f516b3ab325ce58fc98ede14a9f7f5f055c52fb72f597dc0fa0e166e9448755329125db56cde
-Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
-Name: RyukGram(RootHide)
-Author: Ryuk
-
-Package: com.dao.ryukgram
-Architecture: iphoneos-arm64e
 Version: 2.1.0
 Section: 嗨-工具
 Maintainer: Ryuk
@@ -2099,6 +2099,23 @@ MD5sum: af80ec46a2bad50153f7792f001069e3
 SHA1: 37b900237a562362d8cdefce55243c2fe9b45555
 SHA256: 68353bbb4307c7f63694cb37f3f3ada808ebc70bc1d5124516a3cd25240f1115
 SHA512: 479a475f1e3f1bf11c013c6afad2de6b5d9c854d07f236af7eb32bfcfc0fa6c2b184dfde17adc084adb63967dc8dcdf3bb9c92539442c5f4b3f9a221364c7b7a
+Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
+Name: RyukGram(RootHide)
+Author: Ryuk
+
+Package: com.dao.ryukgram
+Architecture: iphoneos-arm64e
+Version: 2.3.0
+Section: 嗨-工具
+Maintainer: Ryuk
+Depends: mobilesubstrate
+Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
+Filename: ./roothide/RyukGram(RootHide)_2.3.0.deb
+Size: 21053504
+MD5sum: 50602b00d3a4377a06f558267227b459
+SHA1: 3ff804d82b4badc9f05cdff01af5ef9d35cdc952
+SHA256: a8265e4317e690bacb02e751a92a6511cd81422f17b447d503e3927b48e30f78
+SHA512: 763a59eb1207941403773f068793d760f140f6cab55b71779c9216553223326fc56d959d2d47c7738007c53b0f5af427b9f05fce7e25766e73b46426ff0a937f
 Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
 Name: RyukGram(RootHide)
 Author: Ryuk
@@ -5388,25 +5405,6 @@ Author: 妖刀
 
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm64
-Version: 7.4.2
-Section: 嗨-工具
-Maintainer: NeoFreeBird
-Installed-Size: 11620
-Depends: mobilesubstrate
-Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./rootless/NFB(rootless)_7.4.2.deb
-Size: 4132268
-MD5sum: e2502fe681427570ad5665356a663c47
-SHA1: c4b5c87a5f2074c14b33cdce8ce5352f2ac16887
-SHA256: 880fc6aed04869a80b9759bf7ab27292b19ea2c6ed5627426671bbaa1da00632
-SHA512: d5a696aa505128934940ed7bcae6a8cf35fa3871ec36d382b0a70aeef111d6098cae615d3adacea26d3e33ac3e067eaaf1a45e5022c9d0e9a35ce56c987f92bb
-Description: NeoFreeBird 推特增强插件。
-Name: NeoFreeBird(rootless)
-Author: NeoFreeBird
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
-
-Package: com.dao.neofreebird.bht
-Architecture: iphoneos-arm64
 Version: 7.5.0
 Section: 嗨-工具
 Maintainer: NeoFreeBird
@@ -5419,6 +5417,25 @@ MD5sum: 30f583e1e399420aec9d62d7b36af83d
 SHA1: 47132b174bd2ed13fbfcc9b10a2e5e97a5b72462
 SHA256: 9c0d17bffff19029cf815ea3430823fa3876aaf4bb2b8dc69ba4695bf50a834b
 SHA512: 5f82453865ea67d35bfa01a9b146a5e0b3da9a19dbe2dcd2f9fc664b0a62522655ce6dea6c70488b1e31fc67cf4974eab7b785ef9a06ffce570ac90ad866cd94
+Description: NeoFreeBird 推特增强插件。
+Name: NeoFreeBird(rootless)
+Author: NeoFreeBird
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
+
+Package: com.dao.neofreebird.bht
+Architecture: iphoneos-arm64
+Version: 7.5.1
+Section: 嗨-工具
+Maintainer: NeoFreeBird
+Installed-Size: 11672
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
+Filename: ./rootless/NFB(rootless)_7.5.1.deb
+Size: 4153384
+MD5sum: 6c81b69b12f9dc2b89771931771fd6f6
+SHA1: 6326e398c4aa041781c50a7fc418bb54996b694c
+SHA256: 93f632bcb92f01e031ee7157da7fd3a4077da4d80090052a2f647cdb25821d0d
+SHA512: db93c8e9eb3948ee2ef79cc58ef475214de6ac413ceb01394404dbec7ad0e78983170eb1ddfdce4135010d6ee3a49732ed6fcb3864d751f7890aea74b9d4952f
 Description: NeoFreeBird 推特增强插件。
 Name: NeoFreeBird(rootless)
 Author: NeoFreeBird
@@ -6035,23 +6052,6 @@ Author: 妖刀
 
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm64
-Version: 2.0.0
-Section: 嗨-工具
-Maintainer: Ryuk
-Depends: mobilesubstrate
-Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
-Filename: ./rootless/RyukGram(rootless)_2.0.0.deb
-Size: 20343796
-MD5sum: eb567d47ab1310a9898a7f39dc8e84bd
-SHA1: f174e3d30c28d607eadb4fce1516ba04127d1080
-SHA256: d345eb33e63d4577fb745ca4799f29406c03ef2d633756d7b56559c20f5d8e58
-SHA512: ef4060777aae33ada3002763b1c33ffed3f364f6fcc1f2daa965d9e655d49a5249a70672199bc8daf4c7a9d28b524feb6f7d1e89c695ecc23c5f187b3c04ccee
-Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
-Name: RyukGram(rootless)
-Author: Ryuk
-
-Package: com.dao.ryukgram
-Architecture: iphoneos-arm64
 Version: 2.1.0
 Section: 嗨-工具
 Maintainer: Ryuk
@@ -6063,6 +6063,23 @@ MD5sum: 06b62a10af5ddeffba72942b9060e741
 SHA1: 992bc2880d1dbdb5d4417625a51d4ce09637ab1a
 SHA256: 6024ff2f64f30f42bc735b42e3e317179e5a57906ad2d1a063ba3d182f6fd20f
 SHA512: 583d7cea30f9fd1030324cf5f2f55272c4eab5f2dcc0d5aa7c034650cec60a78571c42fb102d7826db7ea431d861ce408e0daba587a15e694b2d73e1cc166bda
+Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
+Name: RyukGram(rootless)
+Author: Ryuk
+
+Package: com.dao.ryukgram
+Architecture: iphoneos-arm64
+Version: 2.3.0
+Section: 嗨-工具
+Maintainer: Ryuk
+Depends: mobilesubstrate
+Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
+Filename: ./rootless/RyukGram(rootless)_2.3.0.deb
+Size: 21053848
+MD5sum: 1e48beb6d965d49c2ef848e432c53c56
+SHA1: 824490448561e43b807bb36a10aa0b3f474ce1a2
+SHA256: 7cc69db1b265889fd0144f5043d1539d81bdc3cc6ba0cd797986448ad6477610
+SHA512: 497629782347b2185d553b2e59f6f5eb6a54197978228ca97f4f0e4bc6cebdfced1d81407e9c61961e1b01e0951f7a18ae8620f82c7c6c1ec1867d353eac2b43
 Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
 Name: RyukGram(rootless)
 Author: Ryuk
@@ -15293,25 +15310,6 @@ Author: Sandy0
 
 Package: com.dao.neofreebird.bht
 Architecture: iphoneos-arm
-Version: 7.4.2
-Section: 嗨-工具
-Maintainer: NeoFreeBird
-Installed-Size: 11620
-Depends: mobilesubstrate
-Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
-Filename: ./rootful/NFB_7.4.2.deb
-Size: 4131754
-MD5sum: 0437894fdb864e81f5c4d95c3e0bfeec
-SHA1: 18e5e209a4ec52630c274c88feac819e32143e41
-SHA256: 397a50cf71cf54e8e8c678e1010e226be8a89a45899edb2cc385a7463b858a9f
-SHA512: 3d1095596bb96462bf786850604ca4f360e3114b44d86e19652d0bb67469d1c35ec1d982ef26985811f7931a13feed0c1a0fadaa28215c6c9be020e351731eeb
-Description: NeoFreeBird 推特增强插件。
-Name: NeoFreeBird
-Author: NeoFreeBird
-Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
-
-Package: com.dao.neofreebird.bht
-Architecture: iphoneos-arm
 Version: 7.5.0
 Section: 嗨-工具
 Maintainer: NeoFreeBird
@@ -15324,6 +15322,25 @@ MD5sum: 19338ff5c11085d40653f403614e4c66
 SHA1: e79200af552b602c34c37ff7d33c13ee04cca12c
 SHA256: dadedda84ce48b581a53526a3454fccb3d635341dfe6bd0606afc233cb2b6312
 SHA512: 17d8d1813d6f617e6a2555a22b7a21db5c89eea52e1981d6c0310975f41c39c41e883de4f484d1ae1736497953b7e94d4faebbe876663577dba3bc2379ff292d
+Description: NeoFreeBird 推特增强插件。
+Name: NeoFreeBird
+Author: NeoFreeBird
+Sileodepiction: https://xiangfeidexiaohuo.github.io/sileodepiction/nfb/js.json
+
+Package: com.dao.neofreebird.bht
+Architecture: iphoneos-arm
+Version: 7.5.1
+Section: 嗨-工具
+Maintainer: NeoFreeBird
+Installed-Size: 11672
+Depends: mobilesubstrate
+Conflicts: com.den.twigalaxy, xyz.cypwn.twigalaxy, xyz.cypwn.bhtwitter, com.netskao.twitternoads, xyz.cypwn.bringbacktwitter, com.nfb.tweak
+Filename: ./rootful/NFB_7.5.1.deb
+Size: 4152442
+MD5sum: 091e991f7bdbfdd2ffd3d60c56ef983d
+SHA1: e28aa3f7b6d7df16528f940e5c15416c4b512a61
+SHA256: 1efd01280c6ec5be09c91ea3f4225bde9da75cce965e7020f9c8f9fda49decd4
+SHA512: ceda310d6857db3bf0a2882680baf1c387832cec354d98d5286c7a35a56746d4a4a52f48349e27f07905dfda0ad6e17eb59e7fbf8f2c47f442c39b71b6f36218
 Description: NeoFreeBird 推特增强插件。
 Name: NeoFreeBird
 Author: NeoFreeBird
@@ -16922,23 +16939,6 @@ Author: 妖刀
 
 Package: com.dao.ryukgram
 Architecture: iphoneos-arm
-Version: 2.0.0
-Section: 嗨-工具
-Maintainer: Ryuk
-Depends: mobilesubstrate
-Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
-Filename: ./rootful/RyukGram_2.0.0.deb
-Size: 20340300
-MD5sum: 5222eaeee601f92d0a805c370c2a9916
-SHA1: 0a111244d3d25a049be1a28171c53a80c8fe65a8
-SHA256: cb4a357bcf0b34a103c51ad5d96659e0d5cfbb9466b657fadba662e54cb042f5
-SHA512: 382b6aefd699adf6549801cd2929399b78d8930d0f32abe9624b6da06a0db7cd83da6a0c2c72c0a86c75e5e6f3e2f35135715289ba35de8225e1fd287aaeecde
-Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
-Name: RyukGram
-Author: Ryuk
-
-Package: com.dao.ryukgram
-Architecture: iphoneos-arm
 Version: 2.1.0
 Section: 嗨-工具
 Maintainer: Ryuk
@@ -16950,6 +16950,23 @@ MD5sum: edf3139a112dc52bf7d9e5d2e19150ea
 SHA1: 20f336ad618236cc26bf169777ed85cfdb43b4d1
 SHA256: cf3d180d1ab89391a1e32af87505d0196204c29bb0136506f890d3ad9922609f
 SHA512: b54258bb37c529b39875e909d97270fb0535e46bf736d5e0b675d07509f121ba3995be28d485cfda7b70c9f0b26cb490d8c90d9e3cee8de8dea36c2a403def2e
+Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
+Name: RyukGram
+Author: Ryuk
+
+Package: com.dao.ryukgram
+Architecture: iphoneos-arm
+Version: 2.3.0
+Section: 嗨-工具
+Maintainer: Ryuk
+Depends: mobilesubstrate
+Conflicts: com.faroukbmiled.ryukgram.legacy, com.faroukbmiled.ryukgram
+Filename: ./rootful/RyukGram_2.3.0.deb
+Size: 21055064
+MD5sum: 1c2559a6c85af9ee8d85e15747fa00f4
+SHA1: 8d78156eeff9bf413edd8db1e26624ca12a3abdf
+SHA256: 81ae08048de4ee2ea126b622aab72b27bf144929e23073d2dd24b6fb990eca86
+SHA512: 35a491480125f1f5630c521873f266522772b99477f4c7bd877d56ce59d2a3136d99e1720cf8b6670a0d6f2f28e2ab67b6ff6ae11511468414346b416831b612
 Description: 功能丰富的 Instagram 增强插件，可以下载 1080p 等；插件入口：长按首页（🏠）按钮、或者长按个人页右上角"三"。
 Name: RyukGram
 Author: Ryuk
